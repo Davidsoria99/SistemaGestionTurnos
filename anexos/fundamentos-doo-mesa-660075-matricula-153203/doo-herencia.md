@@ -15,7 +15,7 @@ La **herencia** (o generalización/especialización) es el mecanismo mediante el
 [Ver diagrama UML de Herencia en detalle](img/uml-herencia.png)
 
 ### Descripción y justificación técnica del diagrama
-El diagrama representa una relación de **generalización** (línea continua con punta de triángulo hueco) desde las clases concretas **`Paciente`**, **`Medico`** y **`Recepcionista`** hacia la clase abstracta **`Usuario`**. Como en el centro de salud no existe un usuario genérico sin rol, `Usuario` se define como `«abstract»`, concentrando los atributos protegidos (`# idUsuario`, `# nombre`, `# email`, `# telefono`), el método concreto `validarCredenciales()` y el método abstracto `obtenerRol()`. Cada subclase hereda esa base común y añade únicamente sus datos y operaciones propios (`dni` y `obraSocial` en `Paciente`; `matricula` y `especialidad` en `Medico`; `legajo` en `Recepcionista`).
+El diagrama representa una relación de **generalización** desde las clases concretas **`Paciente`**, **`Medico`** y **`Recepcionista`** hacia la clase abstracta **`Usuario`**. Como en el centro de salud no existe un usuario genérico sin rol, `Usuario` se define como `«abstract»`, concentrando los atributos protegidos (`# idUsuario`, `# nombre`, `# email`, `# telefono`), el método concreto `validarCredenciales()` y el método abstracto `obtenerRol()`. Cada subclase hereda esa base común y añade únicamente sus datos y operaciones propios (`dni` y `obraSocial` en `Paciente`; `matricula` y `especialidad` en `Medico`; `legajo` en `Recepcionista`).
 
 ---
 
