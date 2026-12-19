@@ -15,7 +15,7 @@ El **polimorfismo** es la capacidad de que objetos de distintas clases respondan
 [Ver diagrama UML de Polimorfismo en detalle](img/uml-polimorfismo.png)
 
 ### Descripción y justificación técnica del diagrama
-El diagrama muestra a **`ServicioNotificacion`** conectado por **agregación** (línea continua con diamante hueco) hacia la interfaz **`INotificador`**, la cual define el contrato `+ enviarNotificacion(destino, msg): void`. Las clases concretas **`NotificacionEmail`** y **`NotificacionSMS`** se vinculan a `INotificador` mediante relaciones de **realización / implementación** (línea punteada con triángulo hueco). Gracias a esta estructura, `ServicioNotificacion` delega el envío al contrato abstracto sin acoplarse a ningún canal concreto, permitiendo intercambiar el medio de envío dinámicamente o sumar nuevos canales (como WhatsApp) sin alterar el servicio.
+El diagrama muestra a **`ServicioNotificacion`** conectado por **agregación** hacia la interfaz **`INotificador`**, la cual define el contrato `+ enviarNotificacion(destino, msg): void`. Las clases concretas **`NotificacionEmail`** y **`NotificacionSMS`** se vinculan a `INotificador` mediante relaciones de **realización / implementación**. Gracias a esta estructura, `ServicioNotificacion` delega el envío al contrato abstracto sin acoplarse a ningún canal concreto, permitiendo intercambiar el medio de envío dinámicamente o sumar nuevos canales (como WhatsApp) sin alterar el servicio.
 
 ---
 
