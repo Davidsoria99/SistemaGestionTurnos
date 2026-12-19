@@ -1,18 +1,58 @@
-## Resumen de la Entrega
-**Materia:** Diseño Orientado a Objetos  
-**Mesa N°:** 660075  
-**Alumno:** Soria Jorge David  
-**Matrícula:** 153203  
+# 🟣 PULL REQUEST – Examen Final – Diseño Orientado a Objetos
 
-### Descripción de cambios incluidos
-- Incorporación del **Anexo - Fundamentos del Diseño Orientado a Objetos** (`fundamentos-doo.md` y los cuatro pilares: Abstracción, Encapsulamiento, Herencia y Polimorfismo).
-- Inclusión de fragmentos de diagramas UML y ejemplos de código en Java aplicados al `SistemaGestionTurnos`.
-- Actualización de `anexos/anexos.md`, `README.md` y `changelog.md`.
-- Configuración de plantillas automatizadas de Pull Request en `.github/PULL_REQUEST_TEMPLATE/`.
+---
 
-## Checklist de Verificación
-- [ ] Rama creada desde `develop` y actualizada previo al push.
-- [ ] Pull Request apuntando desde `feature/anexo-fundamentos-doo-mat-153203-mesa-660075` hacia `develop`.
-- [ ] Imágenes y enlaces de diagramas UML verificados.
-- [ ] `changelog.md` actualizado.
-- [ ] Revisión solicitada a `@MVelasquez98`.
+## 📌 Datos del Estudiante
+
+- **Nombre y Apellido:**
+- **Número de Matrícula:**
+- **Materia:** Diseño Orientado a Objetos
+- **Profesor:** Lic. Matías Velasquez
+- **Cuatrimestre/Año:** 2º Cuatrimestre / 2026
+- **Mesa de examen:** N°
+
+---
+
+## 📂 Rama de trabajo
+
+- **Nombre de la rama:** `feature/anexo-fundamentos-doo-mat-xxxx-mesa-xxxx`
+
+---
+
+## 📝 Descripción del trabajo realizado
+
+<!-- Describir los cambios principales realizados en esta entrega -->
+
+---
+
+## 🔗 Archivos modificados / agregados
+
+**Agregados**
+-
+
+**Modificados**
+-
+
+---
+
+## 🔗 Issues vinculados
+
+- Closes #
+
+---
+
+## ✅ Checklist
+
+- [ ] Trabajé sobre una rama `feature/` creada a partir de `develop`
+- [ ] Actualicé la rama con los últimos cambios de `develop` antes de subirla
+- [ ] Realicé commits claros y explicativos
+- [ ] Se actualizó `changelog.md` con esta Pull Request
+- [ ] Solicité la revisión de la PR al usuario `MVelasquez98`
+- [ ] Se notificó en el canal de Slack `#2026-2do-cuat-doo` con el formato correcto
+
+---
+
+## ⚠ IMPORTANTE
+
+🚫 Sin esta Pull Request **no se justifica participación individual**.  
+✅ El archivo `changelog.md` fue actualizado con esta Pull Request.
