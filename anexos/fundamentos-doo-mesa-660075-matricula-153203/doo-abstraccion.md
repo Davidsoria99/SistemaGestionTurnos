@@ -4,7 +4,7 @@ La **abstracción** consiste en identificar y modelar únicamente las caracterí
 
 ### Relación con los principios SOLID y Patrones de Diseño
 * **Principios SOLID:** Se vincula directamente con el **Principio de Responsabilidad Única (SRP)**, ya que abstraer solo lo pertinente al dominio evita sobrecargar una clase con responsabilidades ajenas; con el **Principio de Segregación de Interfaces (ISP)**, al definir contratos abstractos pequeños y específicos; y con el **Principio de Inversión de Dependencias (DIP)**, que exige depender de abstracciones en lugar de implementaciones concretas.
-* **Patrones de Diseño:** Es la base de patrones como **Strategy** y **Adapter** (aplicados en este proyecto), donde los módulos de alto nivel interactúan con una abstracción (`IAsignacionTurno` o `INotificador`) sin conocer los detalles internos de cada algoritmo o librería externa.
+* **Patrones de Diseño:** Es la base de patrones como **Strategy** y **Adapter**, donde los módulos de alto nivel interactúan con una abstracción (`IAsignacionTurno` o `INotificador`) sin conocer los detalles internos de cada algoritmo o librería externa.
 
 ---
 
@@ -15,7 +15,7 @@ La **abstracción** consiste en identificar y modelar únicamente las caracterí
 [Ver diagrama UML de Abstracción en detalle](img/uml-abstraccion.png)
 
 ### Descripción y justificación técnica del diagrama
-El fragmento muestra la asociación entre **`Medico`** (`1`) y **`Turno`** (`0..*`). Para modelar a un profesional de la salud dentro del centro médico, se abstrajeron exclusivamente los datos y operaciones necesarios para gestionar citas: `matricula`, `especialidad`, `horariosDisponibles`, `consultarDisponibilidad()` y `asignarTurno()`. Datos reales de la persona pero irrelevantes para el sistema (como hobbies, grupo sanguíneo o vehículo particular) quedan fuera del modelo. Lo mismo ocurre con `Turno`, que abstrae una cita médica mediante `idTurno`, `fechaHora`, `estado` y las operaciones de ciclo de vida `confirmar()` y `cancelar()`. Esta selección garantiza alta cohesión y evita acoplamiento innecesario con información ajena al dominio.
+El fragmento muestra la asociación entre **`Medico`** (`1`) y **`Turno`** (`0..*`). Para modelar a un profesional de la salud dentro del centro médico, se abstrajeron exclusivamente los datos y operaciones necesarios para gestionar citas: `matricula`, `especialidad`, `horariosDisponibles`, `consultarDisponibilidad()` y `asignarTurno()`. Datos reales de la persona pero irrelevantes para el sistema quedan fuera del modelo. Lo mismo ocurre con `Turno`, que abstrae una cita médica mediante `idTurno`, `fechaHora`, `estado` y las operaciones de ciclo de vida `confirmar()` y `cancelar()`. Esta selección garantiza alta cohesión y evita acoplamiento innecesario con información ajena al dominio.
 
 ---
 
