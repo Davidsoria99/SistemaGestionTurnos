@@ -17,6 +17,6 @@ El propósito de la aplicación es optimizar la programación de turnos médicos
 
 ## Diagramas y Diseños
 
-- [Anexos](anexos.md)
+- [Anexos](anexos/anexos.md)
 - [Diagramas UML](diagrmasUML.md)
 - [Herramientas Agile](herramientas_agile.md)
